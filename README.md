@@ -43,5 +43,5 @@ Software Quality Assurance, Manual Testing, API Testing, Test Automation and Con
 
 ## 📫 Contact
 
-- **LinkedIn:** [My LinkedIn Profile](www.linkedin.com/in/karen-toriz-espinosa-7568b4b4)
+- **LinkedIn:** [My LinkedIn Profile] www.linkedin.com/in/karen-toriz-espinosa-7568b4b4
 - **GitHub:** [@Karen2010-til](https://github.com/Karen2010-til)
